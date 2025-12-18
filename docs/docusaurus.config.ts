@@ -9,12 +9,12 @@ const config: Config = {
   favicon: 'img/favicon.ico',
 
   // Set the production url of your site here
-  url: 'https://github.com/BismaYousuf',
+  url: 'https://github.com',
   // Set the /<baseUrl>/ pathname under which your site is served
-  baseUrl: '/physical-ai-and-humanoid-robotics/',
+  baseUrl: '/',
 
   // GitHub pages deployment config.
-  organizationName: 'Bisma Yousuf',
+  organizationName: 'Sumaira3015',
   projectName: 'physical-ai-and-humanoid-robotics',
 
   onBrokenLinks: 'warn',
@@ -30,7 +30,7 @@ const config: Config = {
 
   // Custom fields for API configuration (used in your hooks)
   customFields: {
-    apiUrl: process.env.REACT_APP_API_URL || 'https://ai-rative-book-backend-production.up.railway.app',
+    apiUrl: process.env.REACT_APP_API_URL || 'web-production-5a308.up.railway.app',
     apiKey: process.env.REACT_APP_API_KEY || '',
   },
 
@@ -41,7 +41,7 @@ const config: Config = {
         docs: {
           sidebarPath: './sidebars.ts',
           // Please change this to your repo.
-          editUrl: 'https://github.com/BismaYousuf',
+          editUrl: 'https://github.com/sumaira3015',
         },
         blog: false, // Blog disabled as per textbook structure
         theme: {
@@ -102,7 +102,7 @@ const config: Config = {
         },
         // GitHub link is handled via CSS in your custom theme or can be added here
         {
-          href: 'https://github.com/BismaYousuf',
+          href: 'https://github.com/sumaira3015',
           label: 'GitHub',
           position: 'right',
         },
@@ -128,12 +128,12 @@ const config: Config = {
           title: 'Community',
           items: [
             {
-              label: 'Bisma GitHub',
-              href: 'https://github.com/BismaYousuf',
+              label: 'Sumaira GitHub',
+              href: 'https://github.com/sumaira3015',
             },
             {
               label: 'LinkedIn',
-              href: 'https://www.linkedin.com/in/bisma-yousuf-52572b2b4/',
+              href: 'https://www.linkedin.com/in/engr-sumaira-irshad-71638825a/',
             },
           ],
         },
@@ -142,7 +142,7 @@ const config: Config = {
           items: [
             {
               label: 'GitHub Repository',
-              href: 'https://github.com/BismaYousuf',
+              href: 'https://github.com/sumaira3015',
             },
           ],
         },
