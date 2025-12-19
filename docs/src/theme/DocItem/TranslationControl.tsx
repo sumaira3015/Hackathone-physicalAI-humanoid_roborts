@@ -4,7 +4,7 @@ import useIsBrowser from '@docusaurus/useIsBrowser';
 import { AuthContext } from '@site/src/components/AuthContext';
 import styles from './ContentControls.module.css';
 
-const API_URL = 'https://ai-rative-book-backend-production.up.railway.app';
+const API_URL = 'https://web-production-5a308.up.railway.app';
 const API_KEY = 'sumaira1234';
 
 // Cache for translated content per page

@@ -5,7 +5,7 @@ import { AuthContext } from '@site/src/components/AuthContext';
 import { getSharedOriginalContent, setSharedOriginalContent } from './TranslationControl';
 import styles from './ContentControls.module.css';
 
-const API_URL = 'web-production-5a308.up.railway.app';
+const API_URL = 'https://web-production-5a308.up.railway.app';
 const API_KEY = 'sumaira1234';
 
 // Cache for personalized content per page + user background
