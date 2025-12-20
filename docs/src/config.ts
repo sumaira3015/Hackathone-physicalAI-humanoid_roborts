@@ -10,7 +10,7 @@ export function useApiConfig() {
   };
   
   return {
-    apiUrl: customFields?.apiUrl || 'https://web-production-5a308.up.railway.app',
+    apiUrl: customFields?.apiUrl || 'https://web-production-84c37.up.railway.app',
     apiKey: customFields?.apiKey || '',
   };
 }

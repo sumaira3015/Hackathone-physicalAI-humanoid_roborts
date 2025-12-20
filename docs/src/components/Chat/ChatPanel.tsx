@@ -24,7 +24,7 @@ interface ChatPanelProps {
 
 type PanelSize = 'small' | 'medium' | 'large';
 //API Configuration
-let API_URL = 'https://web-production-5a308.up.railway.app';
+let API_URL = 'https://web-production-84c37.up.railway.app';
 
 // Agar browser mein 'localhost' likha hai, to Local Backend use karo
 if (typeof window !== 'undefined' && window.location.hostname === 'localhost') {

@@ -30,7 +30,7 @@ const config: Config = {
 
   // Custom fields for API configuration (used in your hooks)
   customFields: {
-    apiUrl: process.env.REACT_APP_API_URL || 'https://web-production-5a308.up.railway.app',
+    apiUrl: process.env.REACT_APP_API_URL || 'https://web-production-84c37.up.railway.app',
     apiKey: process.env.REACT_APP_API_KEY || '',
   },
 
